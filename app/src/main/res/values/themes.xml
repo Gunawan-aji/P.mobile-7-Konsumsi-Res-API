@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Pertemuan7_276" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/orange_500</item>
+
+        <item name="colorPrimaryVariant">@color/orange_700</item>
+
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+
+    <style name="Theme.Pertemuan7_276" parent="Base.Theme.Pertemuan7_276" />
+</resources>
